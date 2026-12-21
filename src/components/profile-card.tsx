@@ -57,10 +57,10 @@ export function ProfileCard({ config, opened, reducedMotion }: ProfileCardProps)
         aria-hidden
         className="absolute -inset-5 rounded-[3rem] bg-[var(--accent)] opacity-20 blur-3xl transition-opacity duration-700"
       />
-      <section className="relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/[0.07] px-5 py-9 text-center shadow-[0_24px_80px_-20px_rgba(0,0,0,0.8),inset_0_1px_0_0_rgba(255,255,255,0.18)] backdrop-blur-2xl transition-all duration-500 ease-out hover:-translate-y-1 hover:border-white/25 hover:bg-white/[0.09] hover:shadow-[0_32px_90px_-24px_rgba(0,0,0,0.85),0_0_60px_-18px_color-mix(in_srgb,var(--accent)_60%,transparent),inset_0_1px_0_0_rgba(255,255,255,0.22)] sm:px-9 sm:py-11">
+      <section className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.025] px-5 py-9 text-center shadow-[0_24px_80px_-20px_rgba(0,0,0,0.8),inset_0_1px_0_0_rgba(255,255,255,0.08)] backdrop-blur-xl transition-all duration-500 ease-out hover:-translate-y-1 hover:border-white/20 hover:bg-white/[0.04] hover:shadow-[0_32px_90px_-24px_rgba(0,0,0,0.85),0_0_60px_-18px_color-mix(in_srgb,var(--accent)_60%,transparent),inset_0_1px_0_0_rgba(255,255,255,0.12)] sm:px-9 sm:py-11">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/[0.07] to-transparent"
+          className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/[0.025] to-transparent"
         />
 
         <div className="relative">
@@ -113,7 +113,7 @@ export function ProfileCard({ config, opened, reducedMotion }: ProfileCardProps)
                       target="_blank"
                       rel="noopener noreferrer"
                       aria-label={link.name}
-                      className="group/icon relative flex size-11 items-center justify-center rounded-full border border-white/10 bg-white/[0.06] text-white/75 outline-none backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[color-mix(in_srgb,var(--accent)_60%,transparent)] hover:bg-[color-mix(in_srgb,var(--accent)_18%,transparent)] hover:text-white hover:shadow-[0_10px_28px_-8px_color-mix(in_srgb,var(--accent)_75%,transparent)] focus-visible:border-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-black/40 active:translate-y-0 active:scale-95 sm:size-12"
+                      className={`group/icon relative flex size-11 items-center justify-center ${link.icon === 'tiktok' ? 'rounded-full hover:rounded-none hover:[clip-path:polygon(25%_6.7%,75%_6.7%,100%_50%,75%_93.3%,25%_93.3%,0_50%)]' : 'rounded-full'} border border-white/10 bg-white/[0.025] text-white/75 outline-none backdrop-blur-md transition-all duration-300 ease-out hover:-translate-y-1 hover:border-[color-mix(in_srgb,var(--accent)_60%,transparent)] hover:bg-[color-mix(in_srgb,var(--accent)_18%,transparent)] hover:text-white hover:shadow-[0_10px_28px_-8px_color-mix(in_srgb,var(--accent)_75%,transparent)] focus-visible:border-[var(--accent)] focus-visible:ring-2 focus-visible:ring-[var(--accent)] focus-visible:ring-offset-2 focus-visible:ring-offset-black/40 active:translate-y-0 active:scale-95 sm:size-12`}
                     >
                       <Icon
                         aria-hidden

@@ -39,7 +39,7 @@ export const config: SiteConfig = {
   username: 'garfield',
   bio: 'lasagna enjoyer · hates mondays · garfield.mom',
   avatar: '/avatar.png',
-  video: 'https://media.matumaka.com/videos/garfield-netanyahu-fb6365650c.mp4',
+  video: '/bg.mp4',
   accentColor: '#ff9d2e',
   typewriter: true,
   socials: [

@@ -78,6 +78,20 @@ export default function App() {
             preload="auto"
             tabIndex={-1}
             disablePictureInPicture
+            onTimeUpdate={(event) => {
+              // Keep the final watermark frames out even if browser loop timing varies.
+              const video = event.currentTarget
+              if (Number.isFinite(video.duration) && video.duration > 2 && video.currentTime >= video.duration - 0.15) {
+                video.currentTime = 0
+              }
+            }}
+            onVolumeChange={(event) => {
+              // Browsers may restore audio on loop; the React state remains authoritative.
+              const video = event.currentTarget
+              if (opened && video.muted !== (muted || volume === 0)) {
+                video.muted = muted || volume === 0
+              }
+            }}
             className={cn(
               'absolute inset-0 size-full object-cover transition-[filter,transform] duration-1000 ease-out',
               opened ? 'scale-100 blur-0' : 'scale-110 blur-2xl brightness-[0.75]',
