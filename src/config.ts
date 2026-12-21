@@ -37,18 +37,17 @@ export type SiteConfig = {
 // This is the only file you need to edit to change the page.
 export const config: SiteConfig = {
   username: 'garfield',
-  bio: 'just an orange cat taking over the internet.',
+  bio: 'lasagna enjoyer · hates mondays · garfield.mom',
   avatar: '/avatar.png',
   video: 'https://media.matumaka.com/videos/garfield-netanyahu-fb6365650c.mp4',
-  accentColor: '#ff8a3d',
+  accentColor: '#ff9d2e',
   typewriter: true,
   socials: [
-    { name: 'Discord', url: 'https://discord.com/users/your-id', icon: 'discord' },
-    { name: 'Instagram', url: 'https://www.instagram.com/garfield', icon: 'instagram' },
-    { name: 'TikTok', url: 'https://www.tiktok.com/@garfield', icon: 'tiktok' },
+    { name: 'Discord', url: 'https://discord.com', icon: 'discord' },
+    { name: 'Instagram', url: 'https://instagram.com', icon: 'instagram' },
+    { name: 'TikTok', url: 'https://tiktok.com', icon: 'tiktok' },
     { name: 'GitHub', url: 'https://github.com/garfieldOnTop', icon: 'github' },
-    { name: 'YouTube', url: 'https://www.youtube.com/@garfield', icon: 'youtube' },
-    { name: 'X', url: 'https://x.com/garfield', icon: 'x' },
+    { name: 'YouTube', url: 'https://youtube.com', icon: 'youtube' },
   ],
 }
 
