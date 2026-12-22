@@ -57,10 +57,10 @@ export function ProfileCard({ config, opened, reducedMotion }: ProfileCardProps)
         aria-hidden
         className="absolute -inset-5 rounded-[3rem] bg-[var(--accent)] opacity-20 blur-3xl transition-opacity duration-700"
       />
-      <section className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-white/[0.025] px-5 py-9 text-center shadow-[0_24px_80px_-20px_rgba(0,0,0,0.8),inset_0_1px_0_0_rgba(255,255,255,0.08)] backdrop-blur-xl transition-all duration-500 ease-out hover:-translate-y-1 hover:border-white/20 hover:bg-white/[0.04] hover:shadow-[0_32px_90px_-24px_rgba(0,0,0,0.85),0_0_60px_-18px_color-mix(in_srgb,var(--accent)_60%,transparent),inset_0_1px_0_0_rgba(255,255,255,0.12)] sm:px-9 sm:py-11">
+      <section className="relative overflow-hidden rounded-[2rem] border border-white/20 bg-white/[0.11] px-5 py-9 text-center shadow-[0_24px_80px_-20px_rgba(0,0,0,0.8),inset_0_1px_0_0_rgba(255,255,255,0.16)] backdrop-blur-2xl transition-all duration-500 ease-out hover:-translate-y-1 hover:border-white/30 hover:bg-white/[0.14] hover:shadow-[0_32px_90px_-24px_rgba(0,0,0,0.85),0_0_60px_-18px_color-mix(in_srgb,var(--accent)_60%,transparent),inset_0_1px_0_0_rgba(255,255,255,0.2)] sm:px-9 sm:py-11">
         <div
           aria-hidden
-          className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/[0.025] to-transparent"
+          className="pointer-events-none absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white/[0.07] to-transparent"
         />
 
         <div className="relative">

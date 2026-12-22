@@ -43,11 +43,7 @@ export const config: SiteConfig = {
   accentColor: '#ff9d2e',
   typewriter: true,
   socials: [
-    { name: 'Discord', url: 'https://discord.com', icon: 'discord' },
-    { name: 'Instagram', url: 'https://instagram.com', icon: 'instagram' },
-    { name: 'TikTok', url: 'https://tiktok.com', icon: 'tiktok' },
-    { name: 'GitHub', url: 'https://github.com/garfieldOnTop', icon: 'github' },
-    { name: 'YouTube', url: 'https://youtube.com', icon: 'youtube' },
+    { name: 'Discord', url: 'https://discord.com/users/1495780620339646596', icon: 'discord' },
   ],
 }
 
